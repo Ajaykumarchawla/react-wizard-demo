@@ -1,0 +1,39 @@
+.formCard {
+  background: #101733;
+  border: 1px solid #1e2742;
+  border-radius: 14px;
+  padding: 20px;
+  width: 100%;
+}
+
+.grid {
+  display: grid;
+  gap: 28px;
+}
+
+.row {
+  display: grid;
+  gap: 6px;
+}
+
+label {
+  font-size: 0.95rem;
+}
+
+input, select {
+  background: #0b1020;
+  color: #e9ecf1;
+  border: 1px solid #2b385f;
+  border-radius: 10px;
+  padding: 10px 12px;
+  outline: none;
+}
+
+input:focus, select:focus {
+  border-color: #4f7cff;
+}
+
+.error {
+  color: #ffb3b3;
+  font-size: 0.85rem;
+}
